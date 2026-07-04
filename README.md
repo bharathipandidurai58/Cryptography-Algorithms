@@ -108,7 +108,7 @@ python sha256_hash.py
 
 ## 👩‍💻 Author
 
-**Priyadharshini E**
+**SHOBANA P**
 
 Cyber Security Internship Project
 
